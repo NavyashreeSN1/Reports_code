@@ -1,0 +1,6 @@
+# --- Core Libraries ---
+fpdf2==2.7.9          # PDF generation library (modern replacement for old fpdf)
+Faker==26.0.0         # For generating fake data
+
+# --- Optional / Helpful Utilities ---
+textwrap3==0.9.2      # For compatibility on some systems where textwrap may need enhancement
